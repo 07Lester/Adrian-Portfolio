@@ -1001,9 +1001,11 @@ footer {
 }
 
 .tl-body p {
-  font-size: 13px;
-  color: var(--muted);
-  line-height: 1.75;
+  font-size: 16px !important;
+  color: red !important;
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
 }
 
 .tl-cta {
