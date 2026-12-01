@@ -22,11 +22,11 @@ window.addEventListener('scroll', () => {
 
 // Scroll-reveal
 const revealEls = document.querySelectorAll(
-  '.service-card, .port-card, .about-feature, .glance-item, .exp-card, .skill-bar-item, .competency-list span, .contact-item'
+  '.service-card, .port-card, .about-feature, .glance-item, .exp-card, .skill-bar-item, .competency-list span, .contact-item, .tl-item'
 );
 revealEls.forEach(el => el.classList.add('reveal'));
 
-const io = new IntersectionObserver((entries) => {
+const io = new IntersectionObserver((entries, i) => {
   entries.forEach((e, i) => {
     if (e.isIntersecting) {
       setTimeout(() => e.target.classList.add('active'), i * 60);
